@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", sans-serif;
+}
+.caixa-principal2 {
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(43, 44, 44);}
+    .top2{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    color: aliceblue;
+}
+.navegador2 ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.top2{
+    box-shadow: 0 1px 5px rgb(26, 25, 25);
+    background-color: rgb(53, 53, 53);
+    height: 45px;
+}
+ul a{
+    color: aliceblue;
+    text-decoration: none;
+}
+.top2 h2{
+    font-weight: 800;
+    font-size: 30px;
+}
+.caixa-principal2 h2{
+    text-align: left;
+
+}
+.caixa-principal {
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(43, 44, 44);
+}
+.top2 h2{
+    font-weight: 800;
+    font-size: 30px;
+}
+    .top2{
+        font-family: "Montserrat", sans-serif;
+    }
